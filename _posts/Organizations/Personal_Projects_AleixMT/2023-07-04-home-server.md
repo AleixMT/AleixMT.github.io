@@ -1,10 +1,10 @@
 ---
 layout: default
 title: home-server
-permalink: /Projects/Personal-Projects/home-server
-parent: Personal Projects
-grand_parent: Projects
-nav_order: 3
+permalink: /Organizations/Personal-Projects-AleixMT/home-server
+parent: Personal projects (AleixMT)
+grand_parent: Organizations
+nav_order: 2
 categories: projects
 tags: projects
 ---

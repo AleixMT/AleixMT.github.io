@@ -1,10 +1,10 @@
 ---
 layout: default
 title: virus-house
-permalink: /Projects/Personal-Projects/virus-house
-parent: Personal Projects
-grand_parent: Projects
-nav_order: 5
+permalink: /Organizations/Personal-Projects-AleixMT/virus-house
+parent: Personal projects (AleixMT)
+grand_parent: Organizations
+nav_order: 4
 categories: projects
 tags: projects
 ---

@@ -1,9 +1,9 @@
 ---
 layout: default
 title: ICIQ-DMP documentation site
-permalink: /Projects/Job-Projects/ICIQ-DMP-documentation-site
-parent: Job Projects
-grand_parent: Projects
+permalink: /Organizations/ICIQ-DMP/ICIQ-DMP-documentation-site
+parent: ICIQ-DMP
+grand_parent: Organizations
 nav_order: 3
 categories: projects
 tags: projects

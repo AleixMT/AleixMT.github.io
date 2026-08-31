@@ -1,10 +1,10 @@
 ---
 layout: default
 title: Trigenic interaction predictor
-permalink: /Projects/Academic-Projects/trigenic-interaction-predictor
-parent: Academic Projects
-grand_parent: Projects
-nav_order: 1
+permalink: /Organizations/Personal-Projects-AleixMT/trigenic-interaction-predictor
+parent: Personal projects (AleixMT)
+grand_parent: Organizations
+nav_order: 6
 categories: projects
 tags: projects
 ---

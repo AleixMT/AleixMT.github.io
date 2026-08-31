@@ -1,10 +1,10 @@
 ---
 layout: default
 title: Problemas Computadores
-permalink: /Projects/Personal-Projects/Problemas-Computadores
-parent: Personal Projects
-grand_parent: Projects
-nav_order: 2
+permalink: /Organizations/VidWise/Problemas-Computadores
+parent: VidWise
+grand_parent: Organizations
+nav_order: 1
 categories: projects
 tags: projects
 ---

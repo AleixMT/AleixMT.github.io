@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Linux Auto Customizer
-permalink: /Projects/Job-Projects/Linux-Auto-Customizer
-parent: Personal Projects
-grand_parent: Projects
+permalink: /Organizations/Gua-tk-software/Linux-Auto-Customizer
+parent: Gua-tk software
+grand_parent: Organizations
 nav_order: 1
 categories: projects
 tags: projects

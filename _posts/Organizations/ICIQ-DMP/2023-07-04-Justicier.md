@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Justicier
-permalink: /Projects/Job-Projects/Justicier
-parent: Job Projects
-grand_parent: Projects
+permalink: /Organizations/ICIQ-DMP/Justicier
+parent: ICIQ-DMP
+grand_parent: Organizations
 nav_order: 2
 categories: projects
 tags: projects

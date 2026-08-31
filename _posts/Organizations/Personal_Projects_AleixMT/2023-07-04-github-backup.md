@@ -1,10 +1,10 @@
 ---
 layout: default
 title: github-backup
-permalink: /Projects/Personal-Projects/github-backup
-parent: Personal Projects
-grand_parent: Projects
-nav_order: 4
+permalink: /Organizations/Personal-Projects-AleixMT/github-backup
+parent: Personal projects (AleixMT)
+grand_parent: Organizations
+nav_order: 1
 categories: projects
 tags: projects
 ---
